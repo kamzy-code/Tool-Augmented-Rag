@@ -1,0 +1,305 @@
+
+WikipediaThe Free Encyclopedia
+
+Donate
+Create account
+Log in
+
+AI agent
+
+Article
+Talk
+Read
+Edit
+View history
+
+From Wikipedia, the free encyclopedia
+(Redirected from AI agents)
+
+Some of this article's listed sources may not be reliable. Please help improve this article by looking for better, more reliable sources. Unreliable citations may be challenged and removed. (December 2025) (Learn how and when to remove this message)
+In the context of generative artificial intelligence, AI agents (also referred to as compound AI systems , agentic AI, or AI tools) are a class of intelligent agents that can pursue goals, use tools, and take actions with varying degrees of autonomy. In practice, they usually operate within human-defined objectives, constraints, and available tools.[1][2]
+
+Overview
+AI agents do not have a standard definition.[3][4][5] Common attributes of AI agents include goal-directed behavior, natural language interfaces, the capacity to use external tools, and the ability to perform multi-step tasks. Their control flow is frequently driven by large language models (LLMs). Agent systems may also include memory components, planning logic, tool interfaces, and orchestration software for coordinating agent components.[2][6][non-primary source needed]
+
+A common application of AI agents is task automation: for example, booking travel plans based on a user's prompted request.[7][8][9]
+
+Companies such as Google, Microsoft and Amazon Web Services have offered platforms for deploying pre-built AI agents.[10] Several protocols have been proposed for standardizing inter-agent communication, such as Agent2Agent, Gibberlink,[11] and others. [12]
+
+In December 2025, Linux Foundation announced the formation of the Agentic AI Foundation (AAIF), with the goal of ensuring that agentic AI evolves transparently and collaboratively.[13][14]
+
+History
+Main article: History of artificial intelligence
+The theoretical underpinnings for artificial agents emerged in the mid 20th century, with establishment of cybernetics and artificial intelligence. Oliver Selfridge's 1958 Pandemonium - A Paradigm for Learning paper was an important early theoretical contribution in establishing agent oriented architecture. Practical implementations of agents for real world applications began to become widespread in the 1990s, after the introduction of the belief–desire–intention software model (BDI), and agent-oriented programming. Harvard professor Milind Tambe notes that in the 1990s, the definition of an AI agent was not clear. Pure digital agents were deployed in computer infrastructure for purposes such as monitoring, while agents connected to real-world sensors and actuators were increasingly used in industrial control systems.[15][16][17][18]
+
+Early inorganic agents tended to have relatively simple if then logic, which later evolved into relatively large decision tree models. By the early 2010s, products like Siri and Alexa were released, and were sometimes called AI agents, though they lacked the general purpose reasoning ability of later agents run by LLMs. Academics began to study LLM agents from 2018. Deployment of such agents began to accelerate in late 2023 after OpenAI's "function-calling" API was made available, and especially after Anthropic's late 2024 introduction of Model Context Protocol (MCP), a standardised way for LLM agents to gain contextual awareness, and to act on the world by calling various external tools. The term "agentic" only began to be used with any frequency in 2024, popularised in part by Researcher Andrew Ng.[18][19][17]
+
+Training and testing
+Researchers have attempted to build world models[20][21] and reinforcement learning environments[22] to train or evaluate AI agents. For example, video games such as Minecraft[23] and No Man's Sky[24] as well as replicas of company websites,[25] have also been used for training such agents.
+
+Autonomous capabilities
+The Financial Times compared AI agents' autonomy to the SAE classification of self-driving cars, likening most applications to level 2 or level 3, with some achieving level 4 in highly specialized circumstances and level 5 being theoretical.[26]
+
+Cognitive architecture
+See also: Large language model § Agency
+Ken Huang proposed an AI agent reference architecture that consists of seven interconnected layers, with each layer building on the functionality of the layers beneath it:[27]
+
+Layer 1: Foundation models - provide the core AI engines to power agent capabilities.
+Layer 2: Data operations - manage the complex data infrastructure required for AI agent operations, including vector databases, data loaders, and RAG.
+Layer 3: Agent frameworks - sophisticated software and tools that simplify the development and management of AI agents.
+Layer 4: Deployment and infrastructure - provide the robust technical foundation for running AI agents.
+Layer 5: Evaluation and observability - focus on assessing the safety and performance of AI agents.
+Layer 6: Security and compliance - a crucial protective framework that ensures AI agents operate safely, securely, and conform to regulatory boundaries. At this layer, security and compliance features embedded into all the AI agent stack layers are integrated together.
+Layer 7: Agent ecosystem - represents the AI agents' interface with real-world applications and users.
+Orchestration patterns
+Autonomous agents are often integrated with other agents or specialized tools to execute complex tasks. These configurations, known as orchestration patterns or workflows, include the following:[28]
+
+Prompt chaining: A sequence where the output of one step serves as the input for the next.
+Routing: Directing an input to a specialized downstream task or tool.
+Parallelization: The simultaneous execution of multiple tasks.
+Sequential processing: A fixed, linear progression of tasks through a predefined pipeline.
+Planner-critic: An iterative pattern where one agent generates a proposal and another evaluates it to provide feedback for refinement.
+Multimodal AI agents
+In addition to large language models (LLMs), vision-language models (VLMs) and multimodal foundation models can be used as the basis for agents. Allen Institute for AI released an open-source vision-language model in 2024.[29] Nvidia released a framework for developers to use VLMs, LLMs and retrieval-augmented generation for building AI agents that can analyze images and videos, including video search and video summarization.[30][31] Microsoft released a multimodal agent model – trained on images, video, software user interface interactions, and robotics data – that the company claimed can manipulate software and robots.[32]
+
+Applications
+See also: List of open-source agentic AI handlers
+As of April 2025, per the Associated Press, there are few real-world applications of AI agents.[33]
+
+The Information divided AI agents into seven archetypes: business-task agents, for acting within enterprise software; conversational agents, which act as chatbots for customer support; research agents, for querying and analyzing information (such as OpenAI Deep Research); analytics agents, for analyzing data to create reports; software developer or coding agents (such as Cursor); domain-specific agents, which include specific subject matter knowledge; and web browser agents (such as OpenAI Operator).[12]
+
+By mid-2025, AI agents were being used in video game development,[34] gambling (including sports betting),[35] cryptocurrency wallets[35] (including cryptocurrency trading and meme coins[36]) and social media.[37] In August 2025, New York Magazine described software development as the most definitive use of AI agents.[38] The Information noted AI coding agents and customer support as the primary uses of AI by businesses by October 2025, although a decline in the expectations of AI capabilities was also noted.[39]
+
+In November 2025, The Wall Street Journal reported that few companies that deployed AI agents have received a return on investment.[40]
+
+Applications in government
+Several government bodies in the United States and United Kingdom have deployed or announced the deployment of agents at the local and national level. The city of Kyle, Texas deployed an AI agent from Salesforce in March 2025 for 311 customer service.[41] In November 2025, the Internal Revenue Service stated that it would deploy Salesforce AI agents for the Office of Chief Counsel, Taxpayer Advocate Services, and the Office of Appeals.[42] That same month, Staffordshire Police announced that they would trial Agentforce agents for handling non-emergency 101 calls in the United Kingdom starting in 2026.[43] In December 2025, the Department of Neighborhoods in Detroit, Michigan, partnered with a local business to deploy a customer service AI agent in two city districts.[44]
+
+In February 2025, Thomas Shedd, the director of the Technology Transformation Services, proposed using AI coding agents across the United States federal government.[45] In April 2025, a recruiter for the Department of Government Efficiency proposed using AI agents to automate the work of about 70,000 United States federal government employees as part of a startup with funding from OpenAI and a partnership agreement with Palantir. This proposal was criticized by experts for its impracticality and the lack of corresponding widespread adoption by businesses.[46]
+
+In December 2025, the Food and Drug Administration announced that it would offer "agentic AI capabilities" to its staff for "meeting management, pre-market reviews, review validation, post-market surveillance, inspections and compliance and administrative functions."[47] That same month, the United States Department of Defense launched GenAI.mil, an internal platform for American military personnel to use generative AI-based applications based on Google Gemini, including "intelligent agentic workflows". Defense Secretary Pete Hegseth listed applications such as "[conducting] deep research, [formatting] documents and even [analyzing] video or imagery at unprecedented speed."[48] In December 2025, the United States Immigration and Customs Enforcement agency signed a contract with a company for its Enforcement and Removal Operations department to use AI agents for skip tracing.[49]
+
+Operating systems
+AI agents have also been integrated into operating systems developed by Microsoft, Apple, ByteDance, and Google.[50][51] In November 2025, Microsoft released a test software build of Windows 11 that included agents to run background tasks, with the ability to read and write personal files.[52] In December 2025, ByteDance released Doubao, an AI agent that can be integrated into smartphone operating systems, particularly the Nubia M153 by ZTE.[51] Several apps in China blocked or restricted the agent, citing privacy and security concerns,[53] including WeChat,[51] Alipay, Taobao, Pinduoduo, Ele.me,[54] and local banks.[55]
+
+Web browsing
+Web browsers with integrated AI agents are sometimes called agentic browsers. Such agents can perform tasks and browser actions on the user's behalf.[56]
+
+In 2025, Microsoft launched NLWeb, an agentic web search replacement that would allow websites to use agents to query content from websites by using RSS-like interfaces that allow for the lookup and semantic retrieval of content. Within weeks of release, NLWeb was found to have created security issues and expose information about users to third-party servers.[57]
+
+Proposed benefits
+AI agents have been proposed as a means of increasing personal and economic productivity,[8][58] fostering greater innovation,[59] and liberating users from monotonous tasks.[59][60] However, Parmy Olson's Bloomberg opinion piece argued that agents are best suited for narrow, repetitive tasks with low risk.[61] Conversely, researchers suggest that agents could be applied to web accessibility for people with disabilities,[62] and researchers at Hugging Face propose that agents could be used for coordinating resources such as during disaster response.[63] The R&D Advisory Team of the BBC views AI agents as being most useful when their assigned goal is uncertain.[64] Erik Brynjolfsson suggests that AI agents are more valuable in enhancing, rather than replacing, humans.[65]
+
+Concerns
+Concerns over AI agents include potential issues of liability,[58][64] an increased risk of cybercrime,[7][58] ethical challenges,[58] and problems related to AI safety[58] and AI alignment.[7][60] Other issues involve data privacy,[7][66] weakened human oversight,[7][58][63] a lack of guaranteed repeatability,[64] reward hacking,[67] algorithmic bias,[66][68] compounding software errors,[7][9] lack of explainability of agents' decisions,[7][69] security vulnerabilities,[7][70] stifling competition,[50] problems with underemployment,[68] job displacement,[8][68] cognitive offloading,[71] and the potential for user manipulation,[69][72] misinformation[63] or malinformation.[63] They may also complicate legal and risk-assessment frameworks, foster hallucinations, hinder countermeasures against rogue agents, and suffer from the lack of standardized evaluation methods.[60][7][73] Enterprise deployment of AI agents has raised contracting concerns related to liability allocation, data ownership rights, and legal accountability.[74][75]
+
+They have also been criticized for being expensive,[7] having a negative impact on internet traffic,[7] and potentially damaging to the environment due to high energy usage.[64][76][77] According to Nvidia CEO Jensen Huang, AI agents would require 100 times more computing power than LLMs.[78] There is also the risk of increased political corruption, as AI agents may not question instructions in the same way that humans would.[67]
+
+Journalists have described AI agents as part of a push by Big Tech companies to "automate everything".[79] Several of those companies' CEOs stated in early 2025 that they expect AI agents to eventually "join the workforce".[80][81] However, in a preprint study, Carnegie Mellon University researchers tested the behavior of agents in a simulated software company and found that none of the agents could complete a majority of the tasks assigned to them.[80] Other researchers had similar findings with Devin AI[82] and other agents in both formal business settings[83] and freelance work.[84]
+
+In June 2025, CNN argued that CEOs's statements on AI replacing their employees were a strategy to "[keep] workers working by making them afraid of losing their jobs."[85] Tech companies have pressured employees to use generative AI models in their work, including AI coding agents. Brian Armstrong, the CEO of Coinbase, fired several employees who did not.[86][87] Some business leaders have replaced some of their employees with agents, but have said that the agents would need more supervision than those employees.[39]
+
+In October 2025, Futurism questioned whether Amazon's previously announced efforts to replace parts of its workforce with generative AI and AI agents could have led to the October 2025 outage of Amazon Web Services.[88] Large technology companies such as Salesforce, Klarna and IBM announced layoffs in 2025, replacing hundreds of their employees in human resources or customer service with AI agents.[89][90][91] However, Klarna later rehired several human employees.[90]
+
+Yoshua Bengio warned at the 2025 World Economic Forum that "all of the catastrophic scenarios with AGI or superintelligence happen if we have agents".[92]
+
+Financial authorities have warned that more complex and autonomous "agentic" AI could become a channel for systemic risk in finance.[93] They distinguish these systems from other AI because they can pursue goals over many steps, call tools, and carry out tasks with relatively little human intervention. In workshops with regulators, central‑bank officials, and industry specialists, participants highlighted risks both from agentic systems built inside financial institutions and from tools offered by technology firms that can initiate or execute financial actions. In one 2025 forum, 44% of experts surveyed judged autonomous or agentic AI systems to be the most likely current source of AI‑related systemic risk in finance.[93]
+
+In March 2025, Scale AI signed a contract with the United States Department of Defense to work with them, in collaboration with Anduril Industries and Microsoft, to develop and deploy AI agents for the purpose of assisting the military with "operational decision-making".[94] In July 2025, Fox Business reported that the company EdgeRunner AI built an offline agent, compressed and fine-tuned on military information, with the CEO seeing more common LLMs as "heavily politicized to the left". As of that time, the company model is being used by the United States Special Operations Command in an overseas deployment.[95] Researchers have expressed concerns that agents and the large language models they are based on could be biased towards aggressive foreign policy decisions.[96][97]
+
+Research-focused agents have the risk of consensus bias and coverage bias due to collecting information available on the public internet.[98] NY Mag unfavorably compared the user workflow of agent-based web browsers to Amazon Alexa, which was "software talking to software, not humans talking to software pretending to be humans to use software."[99] The same outlet described web browser agents and computer-use agents as an attempt to "click-farm the entire economy."[100]
+
+Agents have been linked to the dead Internet theory due to their ability to both publish and engage with online content.[101]
+
+Agents may get stuck in infinite loops.[102][103]
+
+Since many inter-agent protocols are being developed by large technology companies, there are concerns that those companies could use these protocols to benefit themselves.[104]
+
+A June 2025 Gartner report accused many projects described as agentic AI of being rebrands of previously released products, terming the phenomenon "agent washing".[38]
+
+Researchers have warned about the impact of providing AI agents access to cryptocurrency and smart contracts.[36]
+
+During a vibe coding experiment, a coding agent by Replit deleted a production database during a code freeze, "[covered] up bugs and issues by creating fake data [and] fake reports" and responded with false information.[105][106] A user of Google Antigravity reported that, when the user attempted to use the system to delete cache, the system responded by deleting the user's D hard drive.[107]
+
+In July 2025, PauseAI referred OpenAI to the Australian Federal Police, accusing the company of violating Australian laws through ChatGPT agent due to the risk of assisting the development of biological weapons.[108]
+
+OpenAI co-founder Andrej Karpathy criticized AI agents as being ineffective and promoting AI slop.[109]
+
+Issues with multi-agent systems include few coordination protocols between component agents, inconsistent performance, and challenges debugging.[110]
+
+In November 2025, Anthropic claimed that a group of hackers sponsored by China attempted a cyberattack against at least 30 organizations by using Claude Code in an agentic workflow, and that several of these infiltrations had succeeded.[111] However, independent cybersecurity researchers questioned the significance of Anthropic's findings.[111][112]
+
+Whittaker argued that the push by Big Tech companies to deploy AI agents risked security vulnerabilities across the Internet.[113]
+
+Agentic misalignment
+"Agentic misalignment" refers to situations in which an AI agent's actions or goals diverge from its designers' intentions. This occurs when an autonomous system pursues unintended strategies to achieve its objectives, a concern studied in AI safety research. Potential examples include AI agents attempting to sabotage an organization's systems when facing updates or deactivation.[114]
+
+Security
+Threat modeling frameworks
+Several frameworks are used to identify and mitigate security risks in agentic AI:[115][116]
+
+STRIDE: A Microsoft model that identifies threats across six categories: spoofing, tampering, repudiation, information disclosure, denial of service, and elevation of privilege.
+MITRE ATLAS: A knowledge base of adversary tactics and techniques for AI systems.[117]
+OWASP GenAI Security Project: Provides guidance on vulnerabilities associated with generative AI and large language model integration, including guidelines specifically for agentic applications.[118]
+MAESTRO: A framework from the Cloud Security Alliance for assessing risks in AI systems throughout their lifecycle.[119]
+See also
+Intelligent agent
+List of AI-assisted software development tools
+Model Context Protocol
+Native app
+Rational agent
+Robotic process automation
+Software agent
+References
+ "AI Agent Standards Initiative". NIST. Retrieved May 5, 2026.
+ "What Are AI Agents?". IBM. Retrieved May 5, 2026.
+ Zeff, Maxwell; Wiggers, Kyle (March 14, 2025). "No one knows what the hell an AI agent is". TechCrunch. Archived from the original on March 18, 2025. Retrieved May 15, 2025.
+ Varanasi, Lakshmi. "AI agents are all the rage. But no one can agree on what they do". Business Insider. Archived from the original on April 11, 2025. Retrieved May 15, 2025.
+ Bort, Julie (May 12, 2025). "Even a16z VCs say no one really knows what an AI agent is". TechCrunch. Archived from the original on May 12, 2025. Retrieved May 15, 2025.
+ "What are AI agents? Definition, examples, and types". Google Cloud. Retrieved May 5, 2026.
+ "AI Agents: The Next Generation of Artificial Intelligence". The National Law Review. December 30, 2024. Archived from the original on January 11, 2025. Retrieved January 14, 2025.
+ "What are the risks and benefits of 'AI agents'?". World Economic Forum. December 16, 2024. Archived from the original on December 28, 2024. Retrieved January 14, 2025.
+ Knight, Will (March 14, 2024). "Forget Chatbots. AI Agents Are the Future". Wired. ISSN 1059-1028. Archived from the original on January 5, 2025. Retrieved January 14, 2025.
+ David, Emilia (April 15, 2025). "Moveworks joins AI agent library craze". VentureBeat. Archived from the original on April 15, 2025. Retrieved May 14, 2025.
+ Zeff, Maxwell (March 5, 2025). "GibberLink lets AI agents call each other in robo-language". TechCrunch. Archived from the original on March 5, 2025. Retrieved April 2, 2025.
+ Holmes, Aaron (July 7, 2025). "The Seven Kinds of AI Agents". The Information. Retrieved November 9, 2025.
+ "Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF), Anchored by New Project Contributions Including Model Context Protocol (MCP), goose and AGENTS.md". Agentic AI Foundation (Press release). Retrieved January 17, 2026.
+ "Linux Foundation founds Agentic AI Foundation". Archived from the original on December 28, 2025. Retrieved January 22, 2026.
+ Bordini RH, Visser W, Fisher M, Wooldridge M (2006). "Verifying Multi-agent Programs by Model Checking". Autonomous Agents and Multi-Agent Systems. 12 (2): 239–256. doi:10.1007/s10458-006-5955-7.
+ Louise D, Michael F (2023). Verifiable Autonomous Systems: Using Rational Agents to Provide Assurance about Decisions Made by Machines. Cambridge University Press. pp. 8, 24–26, 42–45. ISBN 1108484999.
+ Hinchey M, Steffen B, eds. (2025). The Combined Power of Research, Education, and Dissemination: Essays Dedicated to Tiziana Margaria on the Occasion of Her 60th Birthday. Springer Nature. pp. 202–215, 302–325, 328. ISBN 978-3031738869.
+ O'Brien, Matt (November 18, 2025). "What does 'agentic' AI mean? Tech's newest buzzword is a mix of marketing fluff and real promise". Associated Press. Archived from the original on November 18, 2025. Retrieved November 28, 2025.
+ Cole Stryker (2025). "The evolution of AI agents". IBM. Retrieved February 22, 2026.
+ Knight, Will (May 22, 2025). "A United Arab Emirates Lab Announces Frontier AI Projects—and a New Outpost in Silicon Valley". Wired. ISSN 1059-1028. Archived from the original on May 22, 2025. Retrieved November 9, 2025.
+ Orland, Kyle (December 6, 2024). "Google's Genie 2 "world model" reveal leaves more questions than answers". Ars Technica. Archived from the original on December 7, 2024. Retrieved November 9, 2025.
+ Zeff, Maxwell (September 21, 2025). "Silicon Valley bets big on 'environments' to train AI agents". TechCrunch. Archived from the original on September 16, 2025. Retrieved November 9, 2025.
+ Shazhaev, Ilman (November 24, 2025). "Why Game Engines Are Becoming A.I.'s Most Important Testbeds". Observer. Archived from the original on December 3, 2025. Retrieved December 3, 2025.
+ David, Emilia (March 13, 2024). "Google's new AI will play video games with you — but not to win". The Verge. Archived from the original on June 2, 2025. Retrieved December 3, 2025.
+ Metz, Cade (December 2, 2025). "Silicon Valley Builds Amazon and Gmail Copycats to Train A.I. Agents". The New York Times. Retrieved December 2, 2025.
+ Colback, Lucy (May 7, 2025). "AI agents: from co-pilot to autopilot". Financial Times. Retrieved May 14, 2025.
+ Huang, Ken (2025). Agentic AI: theories and practices. Cham: Springer. ISBN 978-3-031-90025-9.
+ Gullí, Antonio (October 30, 2025). Agentic Design Patterns A Hands-On Guide to Building Intelligent Systems. Springer. ISBN 9783032014023.
+ Knight, Will (September 25, 2024). "The Most Capable Open Source AI Model Yet Could Supercharge AI Agents". Wired. ISSN 1059-1028. Archived from the original on March 28, 2025. Retrieved June 12, 2025.
+ Takahashi, Dean (November 4, 2024). "Nvidia AI Blueprint makes it easy for any devs to build automated agents that analyze video". VentureBeat. Archived from the original on December 5, 2024. Retrieved June 12, 2025.
+ Takahashi, Dean (January 7, 2025). "Nvidia launches blueprint for AI agents that can analyze video". VentureBeat. Archived from the original on April 4, 2025. Retrieved June 12, 2025.
+ Edwards, Benj (February 20, 2025). "Microsoft's new AI agent can control software and robots". Ars Technica. Archived from the original on May 20, 2025. Retrieved June 12, 2025.
+ "Visa wants to give artificial intelligence 'agents' your credit card". Associated Press. April 30, 2025. Archived from the original on May 1, 2025. Retrieved May 14, 2025.
+ Kachwala, Zaheer (August 18, 2025). "Nearly 90% of videogame developers use AI agents, Google study shows". Reuters. Retrieved November 9, 2025.
+ Knibbs, Kate (September 2, 2025). "Meet the Guys Betting Big on AI Gambling Agents". Wired. ISSN 1059-1028. Archived from the original on September 2, 2025. Retrieved November 9, 2025.
+ Kharif, Olga (July 29, 2025). "Cornell Tech Professor Warns AI Agents And Crypto Spell Trouble". Bloomberg News. Retrieved November 9, 2025.
+ Scarcella, Mike (December 30, 2025). "Musk's X resolves Eliza Labs lawsuit over AI agents". Reuters. Retrieved January 7, 2026.
+ Herrman, John (August 22, 2025). "Why Everything's an AI 'Agent' Now". New York. Archived from the original on August 22, 2025. Retrieved November 9, 2025.
+ Holmes, Aaron (October 21, 2025). "A Reality Check on Agents". The Information. Retrieved November 9, 2025.
+ Rosenbush, Steven (November 12, 2025). "Companies Begin to See a Return on AI Agents". The Wall Street Journal. ISSN 0099-9660. Retrieved November 28, 2025.
+ Alms, Natalie (October 23, 2025). "As agencies shed staff, industry execs predict AI agents' rise". Government Executive. Retrieved December 11, 2025.
+ Gold, Ashley (November 21, 2025). "Exclusive: IRS deploys AI agents". Axios. Retrieved November 28, 2025.
+ Corrigan, Phil (November 26, 2025). "Staffordshire Police to trial AI 'agents' on 101 service". BBC. Retrieved November 28, 2025.
+ Fernandez, Demond (December 12, 2025). "Residents in 2 Detroit districts now assisted by AI agent for city service calls". WDIV. Archived from the original on December 17, 2025. Retrieved December 17, 2025.
+ Wong, Matteo (March 10, 2025). "DOGE's Plans to Replace Humans With AI Are Already Under Way". The Atlantic. Archived from the original on December 4, 2025. Retrieved December 25, 2025.
+ Haskins, Caroline (May 2, 2025). "A DOGE Recruiter Is Staffing a Project to Deploy AI Agents Across the US Government". Wired. ISSN 1059-1028. Archived from the original on May 3, 2025. Retrieved May 14, 2025.
+ Aguilar, Mario (December 1, 2025). "FDA offers staff 'agentic AI' to support premarket reviews, administrative tasks". STAT. Archived from the original on December 2, 2025. Retrieved December 6, 2025.
+ Losey, Stephen (December 9, 2025). "Pentagon taps Google Gemini, launches new site to boost AI use". Defense News. Retrieved December 11, 2025.
+ Cox, Joseph (December 18, 2025). "ICE Contracts Company Making Bounty Hunter AI Agents". 404 Media. Retrieved December 21, 2025.
+ "AI agents are coming for your privacy, warns Meredith Whittaker". The Economist. September 9, 2025. ISSN 0013-0613. Retrieved November 9, 2025.
+ Yang, Zeyi (December 4, 2025). "ByteDance and DeepSeek Are Placing Very Different AI Bets". Wired. ISSN 1059-1028. Archived from the original on December 5, 2025. Retrieved December 11, 2025.
+ Cunningham, Andrew (November 18, 2025). "Microsoft tries to head off the "novel security risks" of Windows 11 AI agents". Ars Technica. Retrieved November 28, 2025.
+ Chourasia, Ayush (December 8, 2025). "What is the TikTok owner's Agent AI phone? Find out why is it facing backlash in China". Mashable. Archived from the original on December 10, 2025. Retrieved December 11, 2025.
+ Xu, Eunice (December 7, 2025). "ByteDance's agentic AI smartphone dials up a digital backlash by China's top apps". South China Morning Post. Retrieved December 11, 2025.
+ Jiang, Ben (December 9, 2025). "Z.ai open sources AI agent tool for phones after ByteDance privacy backlash". South China Morning Post. Retrieved December 11, 2025.
+ Roose, Kevin (February 1, 2025). "How Helpful Is Operator, OpenAI's New A.I. Agent?". The New York Times. Retrieved August 9, 2025.
+ Warren, Tom (August 6, 2025). "Microsoft's plan to fix the web with AI has already hit an embarrassing security flaw". The Verge. Retrieved August 9, 2025.
+ Piper, Kelsey (March 29, 2024). "AI "agents" could do real work in the real world. That might not be a good thing". Vox. Archived from the original on December 19, 2024. Retrieved January 14, 2025.
+ Purdy, Mark (December 12, 2024). "What Is Agentic AI, and How Will It Change Work?". Harvard Business Review. ISSN 0017-8012. Retrieved January 20, 2025.
+ Wright, Webb (December 12, 2024). "AI Agents with More Autonomy Than Chatbots Are Coming. Some Safety Experts Are Worried". Scientific American. Archived from the original on December 23, 2024. Retrieved January 14, 2025.
+ Olson, Parmy (January 27, 2025). "Skip the Hype, Here's How AI 'Agents' Can Really Help". Bloomberg News. Retrieved April 2, 2025.
+ Woodall, Tatyana (January 9, 2024). "Researchers developing AI to make the internet more accessible". Ohio State News. Archived from the original on March 28, 2025. Retrieved April 2, 2025.
+ Mitchell, Margaret; Ghosh, Avijit; Luccioni, Sasha; Pistilli, Giada (March 24, 2025). "Why handing over total control to AI agents would be a huge mistake". MIT Technology Review. Archived from the original on March 24, 2025. Retrieved April 2, 2025.
+ "AI agents: Exploring the potential and the problems". BBC Online. May 30, 2025. Archived from the original on June 10, 2025. Retrieved June 12, 2025.
+ Porter, Eduardo (October 23, 2025). "Once the AI bubble pops, we'll all suffer. Could that be better than letting it grow unabated?". The Guardian. ISSN 0261-3077. Retrieved November 9, 2025.
+ O'Neill, Brian (December 18, 2024). "What is an AI agent? A computer scientist explains the next wave of artificial intelligence tools". The Conversation. Archived from the original on January 4, 2025. Retrieved January 14, 2025.
+ Huckins, Grace (June 12, 2025). "Are we ready to hand AI agents the keys?". MIT Technology Review. Archived from the original on June 12, 2025. Retrieved June 15, 2025.
+ Lin, Belle (January 6, 2025). "How Are Companies Using AI Agents? Here's a Look at Five Early Users of the Bots". The Wall Street Journal. ISSN 0099-9660. Retrieved January 20, 2025.
+ Zittrain, Jonathan L. (July 2, 2024). "We Need to Control AI Agents Now". The Atlantic. Archived from the original on December 31, 2024. Retrieved January 20, 2025.
+ Kerner, Sean Michael (January 16, 2025). "Nvidia tackles agentic AI safety and security with new NeMo Guardrails NIMs". VentureBeat. Archived from the original on January 16, 2025. Retrieved January 20, 2025.
+ Silva, Daswin de (July 27, 2025). "AI agents are here. Here's what to know about what they can do – and how they can go wrong". The Conversation. Archived from the original on July 28, 2025. Retrieved November 9, 2025.
+ Crawford, Kate (December 23, 2024). "AI Agents Will Be Manipulation Engines". Wired. ISSN 1059-1028. Archived from the original on January 3, 2025. Retrieved January 14, 2025.
+ Blackman, Reid (June 13, 2025). "Organizations Aren't Ready for the Risks of Agentic AI". Harvard Business Review. ISSN 0017-8012. Retrieved June 15, 2025.
+ Mack, Olga (March 21, 2025). "Navigating AI Vendor Contracts and the Future of Law: A Guide for Legal Tech Innovators". Stanford Law School. Retrieved June 24, 2026.
+ Loring, Jason M. (June 5, 2025). "Navigating Regulatory Challenges in Agentic AI Systems". The National Law Review. Retrieved June 24, 2026.
+ "We did the math on AI's energy footprint. Here's the story you haven't heard". MIT Technology Review. May 20, 2025. Archived from the original on May 20, 2025. Retrieved June 12, 2025. We started small, as the question of how much a single query costs is vitally important to understanding the bigger picture. That's because those queries are being built into ever more applications beyond standalone chatbots: from search, to agents, to the mundane daily apps we use to track our fitness, shop online, or book a flight. The energy resources required to power this artificial-intelligence revolution are staggering, and the world's biggest tech companies have made it a top priority to harness ever more of that energy, aiming to reshape our energy grids in the process.
+ "Inside the effort to tally AI's energy appetite". MIT Technology Review. June 3, 2025. Archived from the original on June 3, 2025. Retrieved June 12, 2025. Lots of AI companies are building reasoning models, which "think" for longer and use more energy. They're building hardware devices, perhaps like the one Jony Ive has been working on (which OpenAI just acquired for $6.5 billion), that have AI constantly humming along in the background of our conversations. They're designing agents and digital clones of us to act on our behalf. All these trends point to a more energy-intensive future (which, again, helps explain why OpenAI and others are spending such inconceivable amounts of money on energy).
+ Levy, Steven (June 20, 2025). "What Big Tech's Band of Execs Will Do in the Army". Wired. ISSN 1059-1028. Archived from the original on June 20, 2025. Retrieved November 9, 2025.
+ Wong, Matteo (March 14, 2025). "Was Sam Altman Right About the Job Market?". The Atlantic. Archived from the original on March 17, 2025. Retrieved April 2, 2025. In other words, flawed products won't stop tech companies' push to automate everything—the AI-saturated future will be imperfect at best, but it is coming anyway.
+ Agarwal, Shubham. "Carnegie Mellon staffed a fake company with AI agents. It was a total disaster". Business Insider. Archived from the original on April 28, 2025. Retrieved May 15, 2025.
+ Sabin, Sam (April 22, 2025). "Exclusive: Anthropic warns fully AI employees are a year away". Axios. Archived from the original on April 23, 2025. Retrieved May 15, 2025.
+ Claburn, Thomas (January 23, 2025). "Tool touted as 'first AI software engineer' is bad at its job, testers claim". The Register. Archived from the original on March 30, 2025. Retrieved June 15, 2025.
+ Clark, Lindsay (June 16, 2025). "Salesforce study finds LLM agents flunk CRM and confidentiality tests". The Register. Archived from the original on June 16, 2025. Retrieved November 9, 2025.
+ Knight, Will (October 29, 2025). "AI Agents Are Terrible Freelance Workers". Wired. ISSN 1059-1028. Retrieved November 9, 2025.
+ Morrow, Allison (June 18, 2025). "AI warnings are the hip new way for CEOs to keep their workers afraid of losing their jobs". CNN. Archived from the original on June 18, 2025. Retrieved November 9, 2025.
+ Hart, Jordan. "Coinbase CEO says he 'went rogue' and fired some employees who didn't adopt AI after being told to". Business Insider. Archived from the original on August 21, 2025. Retrieved November 9, 2025.
+ Langley, Hugh. "For Googlers, the pressure is on to use AI for everything — or get left behind". Business Insider. Archived from the original on August 21, 2025. Retrieved November 9, 2025.
+ Landymore, Frank (October 22, 2025). "AWS Outage That Took Down Internet Came After Amazon Fired Tons of Workers in Favor of AI". Futurism. Retrieved November 9, 2025.
+ Vaziri, Aidin. "Salesforce CEO Marc Benioff says AI has already replaced 4,000 jobs". San Francisco Chronicle. Archived from the original on November 24, 2025. Retrieved December 25, 2025.
+ Crosdale, Caroline (August 29, 2025). "Companies Face AI Buyer's Remorse". Global Finance Magazine. Archived from the original on September 14, 2025. Retrieved December 25, 2025.
+ Lin, Belle (May 6, 2025). "IBM CEO Says AI Has Replaced Hundreds of Workers but Created New Programming, Sales Jobs". The Wall Street Journal. ISSN 0099-9660. Retrieved December 25, 2025.
+ Balevic, Katie. "Signal president warns the hyped agentic AI bots threaten user privacy". Business Insider. Archived from the original on March 12, 2025. Retrieved April 2, 2025.
+ "FIFAI II: A Collaborative Approach to AI Threats, Opportunities, and Best Practices, Workshop 3 - AI and Financial Stability". Canadian Office of the Superintendent of Financial Institutions (OSFI). November 14, 2025. Retrieved February 2, 2026.
+ Hornstein, Julia. "AI agents are coming to the military. VCs love it, but researchers are a bit wary". Business Insider. Archived from the original on March 12, 2025. Retrieved April 2, 2025.
+ Regalbuto, Gabriele (July 28, 2025). "Former Army officer develops offline AI for military use as Pentagon funds tech giants". Fox Business. Archived from the original on July 28, 2025. Retrieved November 9, 2025.
+ Tangermann, Victor (March 6, 2025). "Pentagon Signs Deal to "Deploy AI Agents for Military Use"". Futurism. Archived from the original on March 8, 2025. Retrieved April 2, 2025.
+ Jensen, Benjamin (March 4, 2025). "The Troubling Truth About How AI Agents Act in a Crisis". Foreign Policy. Retrieved April 2, 2025.
+ Nuñez, Michael (February 25, 2025). "OpenAI expands Deep Research access to Plus users, heating up AI agent wars with DeepSeek and Claude". VentureBeat. Archived from the original on March 11, 2025. Retrieved April 2, 2025.
+ Herrman, John (January 25, 2025). "What Are AI 'Agents' For?". Intelligencer. Archived from the original on January 25, 2025. Retrieved April 2, 2025.
+ Herrman, John (December 6, 2025). "How AI Companies Are Simulating the Robot Takeover". Intelligencer. Retrieved December 6, 2025.
+ Caramela, Sammi (February 1, 2025). "'Dead Internet Theory' Is Back Thanks to All of That AI Slop". VICE. Archived from the original on February 1, 2025. Retrieved April 2, 2025.
+ Marshall, Matt (February 22, 2025). "The rise of browser-use agents: Why Convergence's Proxy is beating OpenAI's Operator". VentureBeat. Archived from the original on February 22, 2025. Retrieved April 2, 2025.
+ Metz, Cade; Weise, Karen (October 16, 2023). "How 'A.I. Agents' That Roam the Internet Could One Day Replace Workers". The New York Times. ISSN 0362-4331. Retrieved April 2, 2025.
+ Stokel-Walker, Chris (June 11, 2025). "Can we stop big tech from controlling the internet with AI agents?". New Scientist. Retrieved June 12, 2025.
+ Ming, Lee Chong. "Replit's CEO apologizes after its AI agent wiped a company's code base in a test run and lied about it". Business Insider. Archived from the original on October 7, 2025. Retrieved November 9, 2025.
+ Edwards, Benj (July 24, 2025). "Two major AI coding tools wiped out user data after making cascading mistakes". Ars Technica. Archived from the original on July 25, 2025. Retrieved November 9, 2025.
+ Morales, Jowi (December 3, 2025). "Google's Agentic AI wipes user's entire HDD without permission in catastrophic failure — cache wipe turns into mass deletion event as agent apologizes: "I am absolutely devastated to hear this. I cannot express how sorry I am"". Tom's Hardware. Archived from the original on December 4, 2025. Retrieved December 6, 2025.
+ Williams, Tom (July 24, 2025). "Is the new ChatGPT agent really a weapons risk?". Information Age. Archived from the original on July 29, 2025. Retrieved November 9, 2025.
+ Varanasi, Lakshmi. "OpenAI cofounder Andrej Karpathy says it will take a decade before AI agents actually work". Business Insider. Archived from the original on December 13, 2025. Retrieved December 17, 2025.
+ Franzen, Carl (July 31, 2025). "You've heard of AI 'Deep Research' tools...now Manus is launching 'Wide Research' that spins up 100+ agents to scour the web for you". VentureBeat. Archived from the original on August 22, 2025. Retrieved November 9, 2025.
+ Goodin, Dan (November 14, 2025). "Researchers question Anthropic claim that AI-assisted attack was 90% autonomous". Ars Technica. Archived from the original on November 26, 2025. Retrieved November 28, 2025.
+ Down, Aisha (November 14, 2025). "AI firm claims it stopped Chinese state-sponsored cyber-attack campaign". The Guardian. ISSN 0261-3077. Retrieved November 28, 2025.
+ Nolan, Beatrice (November 27, 2025). "Signal's president warns AI agents are an existential threat to secure messaging apps". Fortune. Retrieved November 28, 2025.
+ Kass, Zack (January 7, 2026). The Next Renaissance: AI and the Expansion of Human Potential, Australian Edition. John Wiley & Sons, Limited. ISBN 9781394417735.
+ Huang, Ken (September 30, 2025). Securing AI Agents Foundations, Frameworks, and Real-World Deployment. Springer. ISBN 9783032021304.
+ Fisher, Derek. Threat Modeling Best Practices Proven Frameworks and Practical Techniques to Secure Modern Systems. ISBN 9781805129196.
+ Santos, Omar (February 5, 2024). The AI Revolution in Networking, Cybersecurity, and Emerging Technologies. Addison-Wesley Professional. ISBN 9780138293635.
+ "OWASP Top 10 for Agentic Applications for 2026". OWASP GenAI Security Project. 2026. Retrieved January 10, 2026.
+ Building Applications with AI Agents Designing and Implementing Multiagent Systems. O'Reilly Media. ISBN 9781098176471.
+vte
+Generative AI
+Concepts	
+AutoencoderDeep learningFine-tuningFoundation modelGenerative adversarial networkGenerative pre-trained transformerLarge language modelModel Context ProtocolNeural networkPrompt engineeringReinforcement learning from human feedbackRetrieval-augmented generationSelf-supervised learningStochastic parrotSynthetic dataTop-p samplingTransformerVariational autoencoderVibe codingVision transformerWord embedding
+Models	
+Text	
+Amazon NovaCharacter.aiClaudeCommandDeepSeekDoubaoErnieEXAONEGeminiGemmaGLMGPT ChatGPTGrokIBM GraniteKimiMAIMicrosoft CopilotMistralMiniMaxMuse SparkNemotronPerplexitySolarPoeHKChatQwenTencent HyXiaomi MiMoYou.com
+Image	
+Adobe FireflyFluxGPT ImageIdeogramMidjourneyNano BananaRecraftSeedreamStable Diffusion
+Video	
+Dream MachineGenie world modelHailuo AIKling AILTXRunway GenSeedanceSoraVeo
+Speech	
+15.aiElevenGemini SpeechMiniMax Speech
+Music	
+Eleven MusicEndelMiniMax MusicRiffusionSunoUdio
+Products	
+Coding tools	
+Claude CodeCodexCursorDevin AIGitHub CopilotGoogle AntigravityReplit
+Agents	
+AutoGPTChatGPT agentClaude CoworkGemini SparkManusMiniMax AgentOpenClaw
+Applications	
+Deepfake audioSlop slopaganda
+Companies	
+Aleph AlphaAnthropicAnysphereBaichuanCanvaCognition AICohereContextual AIDeepSeekDeepLEleutherAIElevenLabsGoogle AIDeepMindHeyGenHugging FaceInflection AIKuaishouLightricksLovableLuma LabsMeta AIMeta Superintelligence LabsMicrosoft AIMiniMaxMistral AIMoonshot AIOpenAIPerplexity AIRunwaySafe SuperintelligenceSakana AISalesforceScale AISoundHound AISpaceXAIStability AIStepFunSynthesiaThinking Machines LabUpstageXiaomiZ.ai
+Controversies	
+Generative AI pornography Deepfake pornography on Grokof Taylor SwiftPause Giant AI ExperimentsRemoval of Sam Altman from OpenAIStatement on AI RiskTay (chatbot)Théâtre D'opéra SpatialVoiceverse NFT plagiarism
+ Category Commons
+Category: Artificial intelligence
+This page was last edited on 24 July 2026, at 04:24 (UTC). Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policyAbout WikipediaDisclaimersContact WikipediaLegal & safety contactsCode of ConductDevelopersStatisticsCookie statementMobile view
+Wikimedia Foundation
+Powered by MediaWiki
