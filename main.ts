@@ -41,7 +41,7 @@ async function main() {
     process.exit(1);
   }
 
-  // await ingestDataFolder();
+  await ingestDataFolder();
 
   const store = getMemoryStore();
   const agent = createAgent({ model: llm, tools, store });
